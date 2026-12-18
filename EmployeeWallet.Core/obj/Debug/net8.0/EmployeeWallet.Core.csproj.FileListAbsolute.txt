@@ -1,0 +1,12 @@
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/EmployeeWallet.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/EmployeeWallet.Core.AssemblyInfoInputs.cache
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/EmployeeWallet.Core.AssemblyInfo.cs
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/EmployeeWallet.Core.csproj.CoreCompileInputs.cache
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/EmployeeWallet.Core.sourcelink.json
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/bin/Debug/net8.0/EmployeeWallet.Core.deps.json
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/bin/Debug/net8.0/EmployeeWallet.Core.dll
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/bin/Debug/net8.0/EmployeeWallet.Core.pdb
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/EmployeeWallet.Core.dll
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/refint/EmployeeWallet.Core.dll
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/EmployeeWallet.Core.pdb
+/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/Debug/net8.0/ref/EmployeeWallet.Core.dll
