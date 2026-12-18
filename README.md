@@ -55,8 +55,8 @@ EmployeeWallet/
 
 | Role | Email | Password |
 |---|---|---|
-| Admin | admin@wallet.test | Admin@123 |
-| Employee | employee@wallet.test | Employee@123 |
+| Admin | john.doe@wallet.com | Admin@123 |
+| Employee | jane.smith@wallet.com | Employee@123 |
 
 These accounts are intended for local development and testing only.
 
