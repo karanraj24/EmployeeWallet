@@ -18,7 +18,17 @@ public static class DatabaseSeeder
             {
                 FullName = "John Doe",
                 Email = "john.doe@wallet.com",
-                PasswordHash = passwordHasher.HashPassword("Admin@123")
+                PasswordHash = passwordHasher.HashPassword("Admin@123"),
+                Role = UserRole.Admin,
+                IsActive = true
+            },
+            new User
+            {
+                FullName = "Jane Smith",
+                Email = "jane.smith@wallet.com",
+                PasswordHash = passwordHasher.HashPassword("User@123"),
+                Role = UserRole.User,
+                IsActive = true
             }
         };
 
