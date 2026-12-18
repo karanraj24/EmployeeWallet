@@ -1,0 +1,222 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Api/EmployeeWallet.Api.csproj": {}
+  },
+  "projects": {
+    "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Api/EmployeeWallet.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Api/EmployeeWallet.Api.csproj",
+        "projectName": "EmployeeWallet.Api",
+        "projectPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Api/EmployeeWallet.Api.csproj",
+        "packagesPath": "/Users/karanrajput/.nuget/packages/",
+        "outputPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/karanrajput/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/EmployeeWallet.Core.csproj": {
+                "projectPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/EmployeeWallet.Core.csproj"
+              },
+              "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Infrastructure/EmployeeWallet.Infrastructure.csproj": {
+                "projectPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Infrastructure/EmployeeWallet.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/EmployeeWallet.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/EmployeeWallet.Core.csproj",
+        "projectName": "EmployeeWallet.Core",
+        "projectPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/EmployeeWallet.Core.csproj",
+        "packagesPath": "/Users/karanrajput/.nuget/packages/",
+        "outputPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/karanrajput/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Infrastructure/EmployeeWallet.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Infrastructure/EmployeeWallet.Infrastructure.csproj",
+        "projectName": "EmployeeWallet.Infrastructure",
+        "projectPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Infrastructure/EmployeeWallet.Infrastructure.csproj",
+        "packagesPath": "/Users/karanrajput/.nuget/packages/",
+        "outputPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/karanrajput/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/EmployeeWallet.Core.csproj": {
+                "projectPath": "/Users/karanrajput/EmployeeWallet/Backend/EmployeeWallet.Core/EmployeeWallet.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
