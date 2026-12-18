@@ -26,8 +26,8 @@ public static class DatabaseSeeder
             {
                 FullName = "Jane Smith",
                 Email = "jane.smith@wallet.com",
-                PasswordHash = passwordHasher.HashPassword("User@123"),
-                Role = UserRole.User,
+                PasswordHash = passwordHasher.HashPassword("Employee@123"),
+                Role = UserRole.Employee,
                 IsActive = true
             }
         };
